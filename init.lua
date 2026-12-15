@@ -10,6 +10,10 @@ maki.setup({
     telemetry = {
         enabled = false,
     },
+    trust = {
+        paths = { "~/git/**", "/tmp/**" },
+        prompt = false,
+    },
 })
 
 maki.api.register_command({
