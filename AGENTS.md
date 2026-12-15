@@ -1,0 +1,1 @@
+/home/lance/git/claude_config/CLAUDE.md
