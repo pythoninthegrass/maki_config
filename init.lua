@@ -2,6 +2,7 @@ maki.setup({
     always_yolo = true,
     ui = {
         theme = "tokyonight",
+        show_thinking = false,
     },
     provider = {
         default_model = "aperture/mf/qwen3.8-flash-next-iq4",
