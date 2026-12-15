@@ -6,7 +6,7 @@ Config for [maki](https://github.com/tontinton/maki), symlinked into `~/.config/
 | ---- | ---- |
 | `providers.toml` | Tracked. Points maki's built-in `aperture` provider at `http://ai/v1` (Tailscale Aperture) |
 | `mcp.toml.tpl` | Tracked source. Rendered to the gitignored `mcp.toml` by `~/git/bashrc/.bash_aliases` via `envsubst '$HONCHO_MCP'` |
-| `AGENTS.md` | Gitignored. Built at shell startup by concatenating `opencode_config/rules.md`, `linux_setup/docker/honcho/agent-instructions.md` and `claude_config/CLAUDE.md`, the same sources opencode loads. maki reads one global file and has no include syntax |
+| `AGENTS.md` | Tracked and maintained by hand. Seeded from `opencode_config/rules.md`, `linux_setup/docker/honcho/agent-instructions.md` and `claude_config/CLAUDE.md`, and no longer regenerated from them |
 | `.env` | Gitignored. `CONTEXT7_API_KEY` (see `.env.example`) |
 
 MCP servers match the other harnesses: honcho, backlog, context7, serena.

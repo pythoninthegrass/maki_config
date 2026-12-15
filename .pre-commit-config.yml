@@ -1,0 +1,39 @@
+fail_fast: true
+
+repos:
+  - repo: local
+    hooks:
+      - id: markdownlint
+        name: markdownlint
+        entry: markdownlint -c .markdownlint.jsonc
+        language: system
+        types: [markdown]
+
+      - id: luacheck
+        name: luacheck
+        entry: luacheck --globals maki --
+        language: system
+        files: \.lua$
+
+      - id: maki-config
+        name: maki loads init.lua
+        entry: bash -c '! maki prompt 2>&1 | grep -E "lua error in [a-z]+/init[.]lua"'
+        language: system
+        files: ^(init\.lua|providers\.toml|themes/.*)$
+        pass_filenames: false
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-added-large-files
+        args: ['--maxkb=2048']
+      - id: check-merge-conflict
+      - id: check-symlinks
+      - id: destroyed-symlinks
+      - id: detect-private-key
+      - id: end-of-file-fixer
+      - id: fix-byte-order-marker
+      - id: mixed-line-ending
+        args: ['--fix=lf']
+      - id: check-toml
+      - id: check-yaml

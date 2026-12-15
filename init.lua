@@ -22,4 +22,3 @@ maki.api.register_command({
         end
     end,
 })
-
