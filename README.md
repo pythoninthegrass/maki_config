@@ -17,6 +17,8 @@ Setup on a new machine:
 ln -sf ~/git/maki_config/providers.toml ~/.config/maki/providers.toml
 ln -sf ~/git/maki_config/mcp.toml ~/.config/maki/mcp.toml
 ln -sf ~/git/maki_config/AGENTS.md ~/.config/maki/AGENTS.md
+ln -sf ~/git/maki_config/init.lua ~/.config/maki/init.lua
+ln -sfn ~/git/maki_config/themes ~/.config/maki/themes
 ```
 
 maki expands `${VAR}` only in `headers` and `environment`, not in `url` or `command`, which is why the Honcho URL goes through `envsubst`.
