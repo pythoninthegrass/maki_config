@@ -1,7 +1,7 @@
 maki.setup({
     always_yolo = true,
     ui = {
-        theme = "tokyonight",
+        theme = "adventure_time",
         thinking_lines = 0,
     },
     provider = {
